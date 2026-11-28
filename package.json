@@ -1,0 +1,33 @@
+{
+  "name": "tenant-management-system-node",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Node.js reference application for comparing three PostgreSQL tenancy models.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "dev": "node --watch --import tsx --env-file-if-exists=.env src/server.ts",
+    "lint": "eslint src test",
+    "start": "node --enable-source-maps dist/server.js",
+    "test": "node --import tsx --test \"test/*.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "fastify": "^5.12.8",
+    "pg": "^8.23.1",
+    "redis": "^5.12.4"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.19.2",
+    "@types/pg": "^8.23.1",
+    "eslint": "^10.15.0",
+    "tsx": "^4.23.15",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.73.0"
+  }
+}
